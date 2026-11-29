@@ -63,3 +63,7 @@ The same value always gets the same token for the whole browser session, so a co
 
 - It guards **pasting text**. Typed text, uploaded files and screenshots are not scanned.
 - Name detection is heuristic. Put client and project names in the client list rather than relying on auto-detection, and use preview mode for highly sensitive material.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
