@@ -34,7 +34,7 @@ The same value always gets the same token for the whole browser session, so a co
 - **Restore real names**: paste the AI's reply into the popup and it swaps `[PERSON_1]` etc. back to the real values, then copies the result.
 - **Counters**: "142 items masked across 37 pastes", useful for showing that the lab is safe.
 - **Never-mask list** for false positives, per-detector and per-site switches.
-- Covers ChatGPT, Claude, Gemini, Microsoft Copilot and Perplexity.
+- Covers ChatGPT, Claude, Gemini, Microsoft Copilot (consumer and Microsoft 365 Copilot at copilot.cloud.microsoft, m365.cloud.microsoft, microsoft365.com, office.com) and Perplexity.
 
 ## Privacy
 

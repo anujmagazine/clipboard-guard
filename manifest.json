@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Clipboard Guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Masks names, phone numbers, PAN, Aadhaar and client names before you paste into ChatGPT, Claude or Gemini. 100% local.",
   "permissions": ["storage"],
   "background": { "service_worker": "background.js" },
@@ -20,11 +20,15 @@
         "https://claude.ai/*",
         "https://gemini.google.com/*",
         "https://copilot.microsoft.com/*",
+        "https://copilot.cloud.microsoft/*",
+        "https://m365.cloud.microsoft/*",
+        "https://www.microsoft365.com/*",
+        "https://www.office.com/*",
         "https://www.perplexity.ai/*"
       ],
       "js": ["names.js", "detector.js", "content.js"],
       "run_at": "document_start",
-      "all_frames": false
+      "all_frames": true
     }
   ]
 }

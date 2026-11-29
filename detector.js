@@ -22,7 +22,7 @@
     detectors: { PERSON: true, PHONE: true, PAN: true, AADHAAR: true, EMAIL: true, CLIENT: true, CARD: true, GSTIN: true, IFSC: true, BANK: true },
     clientTerms: [],            // client names, project codenames, anything sensitive
     allowTerms: [],             // never mask these
-    sites: { 'chatgpt.com': true, 'chat.openai.com': true, 'claude.ai': true, 'gemini.google.com': true, 'copilot.microsoft.com': true, 'www.perplexity.ai': true },
+    sites: { 'chatgpt.com': true, 'chat.openai.com': true, 'claude.ai': true, 'gemini.google.com': true, 'copilot.microsoft.com': true, 'copilot.cloud.microsoft': true, 'm365.cloud.microsoft': true, 'www.microsoft365.com': true, 'www.office.com': true, 'www.perplexity.ai': true },
   };
 
   /* ---------- validators ---------- */

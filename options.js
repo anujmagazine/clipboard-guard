@@ -8,7 +8,9 @@ const DETECTOR_INFO = {
 };
 const SITE_INFO = {
   'chatgpt.com': 'ChatGPT', 'chat.openai.com': 'ChatGPT (old domain)', 'claude.ai': 'Claude', 'gemini.google.com': 'Gemini',
-  'copilot.microsoft.com': 'Microsoft Copilot', 'www.perplexity.ai': 'Perplexity',
+  'copilot.microsoft.com': 'Microsoft Copilot (consumer)', 'copilot.cloud.microsoft': 'Microsoft 365 Copilot',
+  'm365.cloud.microsoft': 'Microsoft 365 app (Copilot Chat)', 'www.microsoft365.com': 'microsoft365.com (Copilot Chat)',
+  'www.office.com': 'office.com (Copilot Chat)', 'www.perplexity.ai': 'Perplexity',
 };
 
 const lines = v => v.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
