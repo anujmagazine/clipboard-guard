@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipboard Guard Settings</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+<main>
+  <header>
+    <img src="icons/icon48.png" alt="" width="36" height="36">
+    <div class="title"><strong>Clipboard Guard</strong><span class="muted">Settings. Saved automatically, synced to your browser profile.</span></div>
+  </header>
+
+  <section class="card">
+    <h2>Client names &amp; sensitive terms</h2>
+    <p class="muted">One per line. Client names, project codenames, deal names, internal product names. Always masked as <code>[CLIENT_n]</code>, whatever the capitalisation.</p>
+    <textarea id="clients" rows="7" placeholder="Tata Motors&#10;Project Falcon&#10;HDFC Bank"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>Never mask</h2>
+    <p class="muted">One per line. Words that get flagged by mistake, e.g. your own company name or a product called "Krishna".</p>
+    <textarea id="allow" rows="4" placeholder="AI&amp;Beyond"></textarea>
+  </section>
+
+  <section class="card">
+    <h2>What to detect</h2>
+    <div id="detectors" class="grid"></div>
+  </section>
+
+  <section class="card">
+    <h2>Where to protect</h2>
+    <div id="sites" class="grid"></div>
+  </section>
+
+  <section class="card">
+    <h2>Data &amp; privacy</h2>
+    <ul class="muted">
+      <li>Detection runs inside the page. No servers, no analytics, no network calls.</li>
+      <li>The token map (<code>[PERSON_1]</code> ↔ real name) is kept in browser memory only and cleared when Chrome closes.</li>
+      <li>Only counts are stored on disk, never the masked values.</li>
+    </ul>
+    <button id="resetStats">Reset counters</button> <span id="saved" class="muted small"></span>
+  </section>
+</main>
+<script src="detector.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

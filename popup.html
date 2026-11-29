@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clipboard Guard</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <div class="title"><strong>Clipboard Guard</strong><span id="state" class="muted">Protecting your pastes</span></div>
+    <label class="switch" title="Turn Clipboard Guard on or off"><input type="checkbox" id="enabled"><span></span></label>
+  </header>
+
+  <section class="stats">
+    <div><b id="total">0</b><span>items masked</span></div>
+    <div><b id="pastes">0</b><span>pastes protected</span></div>
+  </section>
+  <div id="bytype" class="chips"></div>
+
+  <section>
+    <label class="lbl" for="mode">When sensitive data is found</label>
+    <select id="mode">
+      <option value="auto">Mask automatically</option>
+      <option value="review">Show me a preview first</option>
+    </select>
+  </section>
+
+  <section>
+    <label class="lbl" for="reply">Restore real names in an AI reply</label>
+    <textarea id="reply" rows="4" placeholder="Paste the AI's answer containing [PERSON_1], [CLIENT_1]…"></textarea>
+    <div class="row">
+      <span id="mapcount" class="muted small"></span>
+      <button id="restore" class="primary">Restore &amp; copy</button>
+    </div>
+  </section>
+
+  <footer>
+    <button id="opts">Settings &amp; client list</button>
+    <button id="forget" title="Clear the token map held in memory for this browser session">Forget this session</button>
+  </footer>
+  <p class="muted small center">100% local. Nothing leaves your browser.</p>
+<script src="detector.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
